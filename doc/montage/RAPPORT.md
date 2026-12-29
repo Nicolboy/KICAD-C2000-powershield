@@ -1,6 +1,6 @@
 # Versions « montage main » du powershield et du devkit C
 
-Nuit du 2026-12-29, de 20:59 à 21:58. Branche `montage-main` dans les deux dépôts. `main` n'a pas été touchée. Rien n'est poussé ni commandé.
+Nuit du 2026-12-29, de 20:59 à 21:58. Fusionné dans `main` le même soir, après reprise de pistes à la main dans KiCad. Les tableaux ci-dessous décrivent la carte **avant** ces reprises (longueurs, vias, résistances). Rien n'est commandé.
 
 ## Résultat
 
@@ -57,7 +57,12 @@ Résistance continue calculée sur le cuivre (35 µm dehors, 17,5 µm dedans) :
 - Le routage est automatique. Il respecte les règles, mais il est moins ordonné qu'un routage à la main, surtout autour du support C2000, et utilise plus de vias. À relire dans KiCad avant commande.
 - Le plan de masse du dessous est plus découpé ; le retour se fait surtout par In1.
 - Échauffement des régulateurs sous le devkit non calculé.
-- 13 avertissements de sérigraphie sur le shield : cadres de connecteurs au bord de pastilles voisines et textes proches. Sans effet électrique.
+
+## Après la nuit
+
+- Pistes reprises à la main sur les deux cartes.
+- Bouts de piste orphelins du routage automatique menés jusqu'à un centre, ou supprimés ; trois vias d'alimentation du shield rentrés dans leur zone.
+- Les 13 avertissements de sérigraphie du shield sont corrigés : 0 erreur et 0 avertissement au DRC sur les deux cartes.
 
 ## Étapes chronométrées
 
