@@ -27,7 +27,7 @@ Contour, connecteurs, trous de fixation et brochages sont identiques à `main` (
 - Zone sans cuivre de 40 × 9,5 mm autour de l'antenne. Position tirée du plan Espressif : la broche 1 est à y = 146, le bord du devkit à 147,6, l'antenne va jusqu'à 153,9.
 - **H1 n'est plus relié à la masse**, car il touche l'antenne. Le symbole a été changé au schéma. Mettre une vis nylon à cet endroit.
 - Chaque repère de sérigraphie est à côté de sa pièce. Étiquettes courtes sur les points de test.
-- D43 : la valeur du schéma passe de ESDA25W à ESDA25L, seule version compatible avec l'empreinte SOT-23. **À vérifier avant achat.**
+- D43 : la valeur du schéma passe de ESDA25W à ESDA25L, seule version compatible avec l'empreinte SOT-23. **Brochage vérifié le 2026-12-29 sur la fiche ST (DocID7058 Rev 5, p. 1, 3 et 6)** : 1 et 2 = cathodes (CC2, CC1), 3 = anode commune (GND_PRI), 24 V de tenue, 50 pF. Prendre le suffixe **L**, pas W (SOT-323).
 - Règle « hauteur de texte minimale » abaissée de 1,0 à 0,8 mm.
 
 **Devkit C**
