@@ -1,0 +1,2 @@
+import json,collections,sys
+d=json.load(open(sys.argv[1],encoding='utf8')); print(collections.Counter(v['type']+' '+' / '.join(sorted(i['description'].split('sur')[0][:30] for i in v['items'])) for v in d['violations'] if 'silk' not in v['type']).most_common(18)); print(collections.Counter(' / '.join(sorted(i['description'][:30] for i in v['items'])) for v in d['unconnected_items']).most_common(12))

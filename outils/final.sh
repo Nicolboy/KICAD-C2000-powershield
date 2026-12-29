@@ -1,0 +1,5 @@
+#!/bin/bash
+# final.sh carte_remplie_controlee drc.json : textes, reperes, couture, puis batterie complete
+K="/c/Program Files/KiCad/10.0/bin/python.exe"; "$K" outils/retire.py $1 $2 _za.kicad_pcb 2>/dev/null; "$K" outils/textes.py _za.kicad_pcb _zb.kicad_pcb 2>/dev/null; "$K" outils/serig.py _zb.kicad_pcb _zc.kicad_pcb 2>/dev/null | tail -1; bash outils/drc.sh _zc.kicad_pcb _montage_z1
+"$K" outils/couture.py ../_montage_z1/shield.kicad_pcb _zd.kicad_pcb 8 GND GND_PRI 2>/dev/null; bash outils/chrono.sh "Shield : DRC final" bash outils/drc.sh _zd.kicad_pcb _montage_z
+( bash outils/chrono.sh "Shield : raccords stricts" "$K" ../fabrication-pcbway/raccords_stricts.py ../_montage_z/shield.kicad_pcb 2>/dev/null | tail -1 ) & ( bash outils/chrono.sh "Shield : antenne et isolement" "$K" outils/antenne_isolation.py ../_montage_z/shield.kicad_pcb 2>/dev/null ) & ( bash outils/chrono.sh "Shield : compatibilite avec l'origine" "$K" outils/compat.py ../KICAD-C2000-powershield/shield.kicad_pcb ../_montage_z/shield.kicad_pcb 2>/dev/null ) & wait
