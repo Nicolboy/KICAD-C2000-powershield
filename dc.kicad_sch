@@ -1367,7 +1367,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Parts:LDO_3PIN"
+		(symbol "Power_Parts:TLV76133"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1383,7 +1383,7 @@
 					)
 				)
 			)
-			(property "Value" "LDO_3V3_ISO"
+			(property "Value" "TLV76133"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1393,7 +1393,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1404,7 +1404,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "datasheets/dcdc/tlv761-3V3-sot223.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1415,7 +1415,7 @@
 					)
 				)
 			)
-			(property "Description" "LDO 3,3V fixe generique, modele exact a choisir (candidats: MCP1703-3302, AP2210-3.3, decisions.md point ouvert)"
+			(property "Description" "TI TLV76133 - LDO fixe 3,3V, 1A, boitier DCY SOT-223 4 broches, pin1=GND pin2=OUT pin3=IN pin4=OUT(tab)."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1426,7 +1426,7 @@
 					)
 				)
 			)
-			(symbol "LDO_3PIN_0_1"
+			(symbol "TLV76133_0_1"
 				(rectangle
 					(start -5.08 3.81)
 					(end 5.08 -3.81)
@@ -1439,11 +1439,11 @@
 					)
 				)
 			)
-			(symbol "LDO_3PIN_1_1"
+			(symbol "TLV76133_1_1"
 				(pin power_in line
-					(at -10.16 1.27 0)
+					(at 0 -8.89 90)
 					(length 5.08)
-					(name "VIN"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1458,10 +1458,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -8.89 90)
+				(pin power_out line
+					(at 10.16 1.27 180)
 					(length 5.08)
-					(name "GND"
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1476,10 +1476,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 10.16 1.27 180)
+				(pin power_in line
+					(at -10.16 1.27 0)
 					(length 5.08)
-					(name "VOUT"
+					(name "IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1487,6 +1487,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -1.27 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1871,6 +1889,12 @@
 		(uuid "dcee496e-6ccc-4004-b1be-80dab1afe4cd")
 	)
 	(junction
+		(at 78.486 225.552)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ed338d9-c890-49d4-9505-9cb91b904140")
+	)
+	(junction
 		(at 64.008 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2221,6 +2245,16 @@
 			(type default)
 		)
 		(uuid "b188d877-dae6-4136-ae24-c1a096243a13")
+	)
+	(wire
+		(pts
+			(xy 77.724 225.552) (xy 78.486 225.552)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "491ad376-becc-46c1-a74b-5b133cb915e9")
 	)
 	(wire
 		(pts
@@ -5579,7 +5613,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Parts:LDO_3PIN")
+		(lib_id "Power_Parts:TLV76133")
 		(at 67.564 224.282 0)
 		(unit 1)
 		(body_style 1)
@@ -5599,7 +5633,7 @@
 				)
 			)
 		)
-		(property "Value" "LDO_3V3_ISO"
+		(property "Value" "TLV76133"
 			(at 67.564 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5609,7 +5643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223"
 			(at 67.818 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -5648,6 +5682,9 @@
 		)
 		(pin "3"
 			(uuid "ca3894cc-9a58-4829-9f98-3d3c8e198052")
+		)
+		(pin "4"
+			(uuid "72bb84ce-cec2-4e0d-be54-bf56b06c45f5")
 		)
 		(instances
 			(project "shield"
