@@ -76,7 +76,100 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|106750000|74250000|36423c3c-4723-4538-a1a2-092849b8506a|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|110210000|116790000|ce9b4fbf-0e0f-4cef-90ab-697891263479|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|117000000|74250000|3d1d6707-288f-4631-8d99-b2bc131f7089|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|130546500|132294000|aef10fb4-4c3e-49f8-a46c-dd9a684d2dde|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|130546500|90424000|aa95c79e-5aeb-4d29-bfd3-27b0bf8039ed|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|145755000|30120000|72901a93-a523-465b-ac89-8cc2d5edab2d|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|156200500|90424000|021d7bf9-9f73-4046-8089-e3bb22347e70|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|156240500|132294000|52329e97-c47d-4e29-a3a3-8738e95410dd|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|159750000|30936000|bef417d2-f7eb-4cdc-9edf-9010e47eb123|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|181600500|90424000|7f2780e7-d4ff-4a9d-8c83-2522c602b286|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|181646500|132294000|15f5bb4b-6069-4fc5-b7b5-1c209c9800cf|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|181730000|29500000|794b6040-2aee-4f9b-9a64-19e473a6c2bc|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|182441500|50344000|fa338bbc-628c-4be9-9dab-95ed79f7e9d5|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|207000500|132334000|283617e4-f479-428e-a829-8350a2517517|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|207000500|49820000|214144b5-8118-4fd0-8bc1-ba0064ca737b|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|207000500|90424000|f5bacb60-f175-4dd7-bd27-98b0d23f3d13|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|43140000|126950000|5c22d7b7-d594-45f2-9145-421cc8eae8e1|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|66000000|126950000|689abaa5-9161-410b-a79b-b3d2f33404f1|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|82270000|116790000|b5b87607-3965-48e3-9cdd-112aedfc7cae|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "lib_footprint_mismatch|96000000|74225000|d561793c-59a5-48a9-9c3e-69fcca417829|00000000-0000-0000-0000-000000000000",
+          "Reglage voulu : anneaux internes inutiles retires (retour GND entre broches). Ne pas mettre a jour depuis la librairie"
+        ],
+        [
+          "silk_edge_clearance|155280000|27000000|fc1f93d4-4d9c-473c-ac29-2b73994a723c|165397f7-48ab-4f12-b3e1-de2245358c86",
+          "Connecteur USB place volontairement au bord"
+        ],
+        [
+          "silk_edge_clearance|164220000|26936000|fc1f93d4-4d9c-473c-ac29-2b73994a723c|e61225e9-6e2a-4516-a110-fee9f032b839",
+          "Connecteur USB place volontairement au bord"
+        ],
+        [
+          "silk_edge_clearance|164220000|27000000|fc1f93d4-4d9c-473c-ac29-2b73994a723c|ef9cb05e-e270-43e2-b00a-9ce1065770a0",
+          "Connecteur USB place volontairement au bord"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -146,7 +239,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.1,
+        "min_clearance": 0.14,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -545,7 +638,7 @@
   "net_settings": {
     "classes": [
       {
-        "clearance": 0.1,
+        "clearance": 0.14,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
@@ -557,7 +650,7 @@
         "wire_width": 8
       },
       {
-        "clearance": 0.1,
+        "clearance": 0.14,
         "name": "Alim",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -569,7 +662,7 @@
         "wire_width": 8
       },
       {
-        "clearance": 0.1,
+        "clearance": 0.14,
         "name": "Analogique",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
