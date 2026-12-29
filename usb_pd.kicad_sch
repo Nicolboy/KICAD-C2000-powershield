@@ -7998,7 +7998,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "10uF"
 			(at 22.352 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)

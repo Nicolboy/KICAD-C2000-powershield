@@ -3250,7 +3250,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "10uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "8dbaffb3-e5a3-4d57-a180-d90da7b13cbd")
@@ -7873,7 +7873,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "10uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "55c59a57-67c9-44db-943b-eca3e577acc0")
@@ -29356,7 +29356,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uF"
+		(property "Value" "10uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "2e54e41c-5a7a-45e5-a923-6150cda0c2fd")
@@ -44819,7 +44819,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "10uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "de9a604d-fd73-4cd2-a969-4fc662aa8d41")
@@ -57229,7 +57229,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "10uF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "38635e73-43d1-4ab7-a2ce-0c808c9dbded")
