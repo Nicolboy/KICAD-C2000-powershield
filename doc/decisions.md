@@ -1074,6 +1074,10 @@ board** :
   pins2/3/4=Source, pin5=Drain+broches6/7/8+pastille thermique
   fusionnées — convention Vishay standard pour ce boîtier, à confirmer
   visuellement avant commit).
+  **Corrigé le 2026-12-30 : ce brochage était faux.** Fiche Vishay 66963
+  rev B, p. 1 : 1-2-3 = Source, 4 = Gate, languette = Drain, boîtier
+  PowerPAK **SO-8L**. Symbole, empreinte (`PowerPAK_SO-8L_Single`) et
+  routage de Q1 repris par `outils/q1_so8l.py`.
 - **2 LED 3mm rouge/vert** (traversant) au lieu du LD20 (RGB SMT) + LD21
   de l'eval board — branchées sur 2 des 3 flags `GPOD`/`HVO1`/`HVO2`
   (POWER_OK par palier de PDO négocié, config NVM par défaut conf3),

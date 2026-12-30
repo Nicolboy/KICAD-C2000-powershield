@@ -1944,7 +1944,7 @@
 					)
 				)
 			)
-			(property "Description" "Vishay P-channel MOSFET simple (confirme par l'utilisateur, pas un dual), PowerPAK SO-8 single, 60V/52A/18mOhm. Empreinte = bibliotheque KiCad standard Package_SO:PowerPAK_SO-8_Single (pin1=Gate, pins2-3-4=Source, pin5=Drain+broches6-7-8+pastille thermique fusionnees). Convention Vishay PowerPAK SO-8 single-die standard, a confirmer visuellement contre la datasheet avant commit (voir doc/decisions.md)."
+			(property "Description" "Vishay P-channel MOSFET simple (confirme par l'utilisateur, pas un dual), PowerPAK SO-8L Single, 60V/52A/18mOhm. Empreinte = bibliotheque KiCad standard Package_SO:PowerPAK_SO-8L_Single. Brochage lu sur la fiche Vishay 66963 rev B p.1 : 1-2-3 = Source, 4 = Gate, 5 (languette) = Drain."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1979,7 +1979,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2033,7 +2033,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5764,7 +5764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:PowerPAK_SO-8_Single"
+		(property "Footprint" "Package_SO:PowerPAK_SO-8L_Single"
 			(at 70.866 151.13 0)
 			(hide yes)
 			(show_name no)
